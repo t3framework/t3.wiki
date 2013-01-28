@@ -12,7 +12,6 @@
 - Joomla 3.0 http://demo.t3.joomlart.com/joomla30/
 - Joomla 2.5 http://demo.t3.joomlart.com/joomla25/
 <p>Backend Admin Login: username=demo, password=demo</p>
-
-<h3>Demo</h3>
+<h3>Download</h3>
 - Stable version: http://www.joomlart.com/forums/downloads.php?do=cat&id=460
 - Lastest Builds: https://github.com/t3framework/t3/tags 
