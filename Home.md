@@ -9,17 +9,8 @@
 
 <h2>Resources: </h2>
 <h3>Demo</h3>
-<ul>
-<li><a class="internal present" href="http://demo.t3.joomlart.com/joomla25/">Joomla 2.5</a></li>
-<li><a class="internal present" href="http://demo.t3.joomlart.com/joomla30/">Joomla 3.0</a></li>
-<li><a class="internal present" href="http://t3.joomlart.com/">Info Site</a></li>
-</ul>
-<p>Backend Admin Login: username=demo, password=demo</p>
-<h3>Demo</h3>
-- <a class="internal present" href="http://demo.t3.joomlart.com/joomla25/">Joomla 2.5</a>
-- <a class="internal present" href="http://demo.t3.joomlart.com/joomla30/">Joomla 3.0</a>
-- <a class="internal present" href="http://t3.joomlart.com/">Info Site</a>
-
+- Joomla 3.0 http://demo.t3.joomlart.com/joomla30/
+- Joomla 2.5 http://demo.t3.joomlart.com/joomla25/
 <p>Backend Admin Login: username=demo, password=demo</p>
 <h3>Demo</h3>
 - Stable version: http://www.joomlart.com/forums/downloads.php?do=cat&id=460
