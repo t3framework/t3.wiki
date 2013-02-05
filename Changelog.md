@@ -11,6 +11,7 @@
 <h3>New Features:</h3>
 - Megamenu: Support Bootstrap icon for menu item.
 - Add option "Optimize CSS" that allows to join and minify CSS.
+
 <h3>Improvement</h3>
 - Megamenu: Support fullwidth for first level submenu 
 <p>Link: https://github.com/t3framework/t3/commit/b0e3a746ab36680e1f3ffa4be0d9d689e09068de</p>
