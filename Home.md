@@ -1,3 +1,8 @@
+Bug Tracker & Changelog
+------------
+- Changelog:  
+- Have a bug or a feature request? Feel free to open an issue via this link https://github.com/t3framework/t3/issues
+
 Download 
 --------
 - Stable version: http://www.joomlart.com/forums/downloads.php?do=cat&id=460
@@ -15,11 +20,6 @@ Help & Userguide
 - Document: http://t3-framework.org/documentation.html
 - Youtube Playlist T3v3 Feature Tour: http://www.youtube.com/playlist?list=PL4BjMzuBkvR9BLKw6MfLl1m4Q6D7HN0br
 - Google Groups for question/discussion: https://groups.google.com/forum/#!forum/t3fw
-
-Bug Tracker & Changelog
-------------
-- Have a bug or a feature request? Feel free to open an issue via this link https://github.com/t3framework/t3/issues
-- Changelog: 
 
 Contribution & Developer Network
 ----------
