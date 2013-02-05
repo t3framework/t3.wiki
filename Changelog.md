@@ -10,7 +10,7 @@
 <h2>Version 1.1.0 RC2 (5th, February, 2013)</h2>
 <h3>New Features:</h3>
 - Megamenu: Support Bootstrap icon for menu item.
-- Add option "Optimize CSS" that allows to join and minify CSS.
+- Add option "Optimize CSS" to join and minify CSS.
 
 <h3>Improvement</h3>
 - Megamenu: Support fullwidth for first level submenu 
