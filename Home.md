@@ -1,6 +1,6 @@
 Bug Tracker & Changelog
 ------------
-- Changelog:  
+- Changelog: https://github.com/t3framework/t3/wiki/Changelog
 - Have a bug or a feature request? Feel free to open an issue via this link https://github.com/t3framework/t3/issues
 
 Download 
