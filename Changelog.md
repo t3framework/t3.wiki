@@ -58,9 +58,9 @@
 - Megamenu Admin: (fix) Toolbox is not well displayed in Joomla 2.5
 <p>Link: https://github.com/t3framework/t3/commit/481410d74319f5a8952c0486b06e4ec47b6ce98e</p>
 - Fix language parse error 
-<p>Link: </p>
+<p>Link: https://github.com/t3framework/t3/issues/24</p>
 - Fix layout dialog
-<p>Link: </p>
+<p>Link: https://github.com/t3framework/t3/issues/23</p>
 - Fix LESS cache for theme
 <p>Link: https://github.com/t3framework/t3/commit/7d3564c3239b41dfa64a07256225d9f2f1dd0c1b</p>
 - Megamenu Admin: (fix) cannot click on link in toolbox
