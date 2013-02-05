@@ -57,3 +57,31 @@
 <h3>Bug Fix</h3>
 - Megamenu Admin: (fix) Toolbox is not well displayed in Joomla 2.5
 <p>Link: https://github.com/t3framework/t3/commit/481410d74319f5a8952c0486b06e4ec47b6ce98e</p>
+- Fix language parse error 
+<p>Link: </p>
+- Fix layout dialog
+<p>Link: </p>
+- Fix LESS cache for theme
+<p>Link: https://github.com/t3framework/t3/commit/7d3564c3239b41dfa64a07256225d9f2f1dd0c1b</p>
+- Megamenu Admin: (fix) cannot click on link in toolbox
+<p>Link: https://github.com/t3framework/t3/commit/95d9d67db1470621f2ff46fc4fca6f5f034981b0</p>
+- Change encoding to UTF-8 without BOM
+<p>Link: https://github.com/t3framework/t3/commit/868326cd3d7750ff2962be7fd19225d9c0d47802</p>
+- Editing template Invalid argument supplied for foreach mod_menu/default.php line 23 error
+<p>Link: https://github.com/t3framework/t3/issues/19</p>
+- Fix use default visible(show/hide) value
+<p>Link: https://github.com/t3framework/t3/commit/1879476e167982b21127e79be9faf2244d7df7cd</p>
+- Fix missing custom.css file
+<p>Link: https://github.com/t3framework/t3/commit/39bd32d9c5f7e50d13d5cbcad3019728a74815f2</p>
+- Fix Submenus are duplicated when adding a blank column
+<p>Link: https://github.com/t3framework/t3/commit/dcf6b5558596668b96db20ea4dbe39c71fdf7fa9</p>
+- Correct show/hide configration in backend for Article page
+<p>Link: https://github.com/t3framework/t3/commit/776863160b7a0c24d417a8c34f2671bd0db6b388</p>
+- Fix: remove Template title to fix duplicate title
+<p>Link: https://github.com/t3framework/t3/commit/e0044e27c821ceca00fa64be135d49527a821d23</p>
+- Fix ThemeMagic color transparent filter
+<p>Link: https://github.com/t3framework/t3/commit/4300bb6d630ec430c9b9fbe391ebee086621dcde</p>
+- Fix jQuery conflict
+<p>Link: https://github.com/t3framework/t3/commit/5be36725b5edb0d9f159b338ba6d430fda258239</p>
+- Single preload T3 Plugin language
+<p>Link: https://github.com/t3framework/t3/commit/da67a5aa9d6af2b9796bcf9e8e8cfd0dae2530a9</p>
