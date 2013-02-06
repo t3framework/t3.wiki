@@ -1,5 +1,5 @@
 <h2>Version 1.1.0 RC1 (25th, January, 2013)</h2>
-<h3>Bug fix</h3>
+<h3>New Features</h3>
 - Megamenu is now fully integrated
 - Enable selection popover menu for standard module in the Layout >> Module Positions
 - Hide/Show option for module position in Layout >> Responsive Layout
