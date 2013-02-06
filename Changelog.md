@@ -14,7 +14,7 @@
 
 <h3>Improvement</h3>
 - Megamenu: Support fullwidth for first level submenu | <a href="https://github.com/t3framework/t3/commit/b0e3a746ab36680e1f3ffa4be0d9d689e09068de">Link</a> 
-- Improve performance when development mode is enabled </p>
+- Improve performance when development mode is enabled 
 <p>Link: https://github.com/t3framework/t3/commit/e90b69a772e1a56cbfb3bd6e2a542d3eb83421c9</p>
 - Update Blank Template style 
 <p>Link: https://github.com/t3framework/t3/commit/2dd3a40012b33687051c54e8c5910e6bb725ceb3</p>
