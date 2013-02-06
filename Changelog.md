@@ -1,3 +1,16 @@
+<h2>Version: 1.1.0 RC1 - 25/01/2013</h2>
+
+<h3>Bug Fix</h3>
+- Various bug fixes
+- Megamenu is now fully integrated
+- Enable selection popover menu for standard module in the Layout >> Module Positions
+- Hide/Show option for module position in Layout >> Responsive Layout
+- Removing JA prefix out of the framework name, T3 Blank template, functions & class name
+- Improve visualization for Unsaved status of any Tab.
+- Remove the popup for Quick Tour at the first use of the framework (it can be annoying for developers who use T3 for many project at the same time) 
+
+<h2>Version: 1.1.0 RC2 - 05/02/2013</h2>
+
 <h3>Improvement</h3>
 - Megamenu: Support fullwidth for first level submenu | <a href="https://github.com/t3framework/t3/commit/b0e3a746ab36680e1f3ffa4be0d9d689e09068de">Link</a> 
 - Improve performance when development mode is enabled | <a href="https://github.com/t3framework/t3/commit/e90b69a772e1a56cbfb3bd6e2a542d3eb83421c9">Link</a>
