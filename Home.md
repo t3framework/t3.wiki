@@ -1,1 +1,1 @@
-I moved HERE https://github.com/t3framework/t3/blob/master/CHANGELOG.md
+### I moved HERE https://github.com/t3framework/t3/blob/master/CHANGELOG.md
