@@ -1,1 +1,1 @@
-### Changelog is moved to: https://github.com/t3framework/t3/blob/master/CHANGELOG.md
+### Changelog has been moved to: https://github.com/t3framework/t3/blob/master/CHANGELOG.md
